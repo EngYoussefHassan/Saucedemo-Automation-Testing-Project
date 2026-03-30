@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify positive Add to Cart scenario in Saucedemo website","383","positiveAddToCartScenario","Default Suite","2026-03-30","passed","2026-03-30","tests.HomePageTest","saucelab","tests.HomePageTest","positiveAddToCartScenario"
